@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://labeltrim.vercel.app/sitemap.xml
