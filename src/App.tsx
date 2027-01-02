@@ -2,6 +2,9 @@ import { Fragment, useMemo, useRef, useState } from "react";
 import DropZone from "./components/DropZone";
 import PreviewPane from "./components/PreviewPane";
 import ReportPanel from "./components/ReportPanel";
+import SiteFooter from "./components/SiteFooter";
+import SiteNav from "./components/SiteNav";
+import ToolContent from "./components/ToolContent";
 import {
   IconAlert,
   IconCheck,
@@ -218,7 +221,7 @@ export default function App() {
 
       {/* header */}
       <header className="sticky top-0 z-20 border-b border-white/5 bg-slate-950/70 backdrop-blur-xl">
-        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-3">
           <div className="flex items-center gap-2.5">
             <Logo className="h-8 w-8" />
             <div className="leading-tight">
@@ -230,6 +233,9 @@ export default function App() {
             <span className="ml-1 hidden rounded-full border border-fk/30 bg-fk/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-fk-soft sm:inline">
               v1 · MVP
             </span>
+          </div>
+          <div className="order-3 flex w-full items-center lg:order-none lg:w-auto">
+            <SiteNav />
           </div>
           <div className="flex items-center gap-3">
             <Steps phase={phase} />
@@ -388,21 +394,11 @@ export default function App() {
             </div>
           </div>
         )}
+        <ToolContent />
       </main>
 
       {/* footer */}
-      <footer className="border-t border-white/5 py-8">
-        <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 text-center">
-          <p className="text-[11px] leading-relaxed text-slate-500">
-            <span className="font-semibold text-slate-400">LabelTrim</span> · v1 MVP · parses PDFs
-            entirely in your browser — no upload, no server, no database, no retention.
-          </p>
-          <p className="text-[10px] text-slate-600">
-            Flipkart is a trademark of Flipkart Internet Pvt. Ltd. LabelTrim is an independent
-            internal tool, not affiliated with Flipkart.
-          </p>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

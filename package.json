@@ -4,8 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "npm run static:pages && vite",
+    "build": "npm run static:pages && vite build",
+    "static:pages": "node scripts/build-static-pages.mjs",
     "preview": "vite preview",
     "test:compat": "node test/build.mjs && node test/dist/pipeline.test.mjs"
   },
