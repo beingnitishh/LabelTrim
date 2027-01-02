@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    { "source": "/about", "destination": "/about/index.html" },
+    { "source": "/contact", "destination": "/contact/index.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
+    { "source": "/terms", "destination": "/terms/index.html" },
+    { "source": "/how-to-use", "destination": "/how-to-use/index.html" },
+    { "source": "/faq", "destination": "/faq/index.html" },
+    { "source": "/guides/flipkart-label-printing", "destination": "/guides/flipkart-label-printing/index.html" },
+    { "source": "/guides/thermal-printer-settings", "destination": "/guides/thermal-printer-settings/index.html" },
+    { "source": "/guides/label-sizes", "destination": "/guides/label-sizes/index.html" },
+    { "source": "/guides/packing-and-dispatch", "destination": "/guides/packing-and-dispatch/index.html" },
+    { "source": "/guides/label-quality-checklist", "destination": "/guides/label-quality-checklist/index.html" }
+  ]
+}
